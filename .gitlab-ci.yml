@@ -1,0 +1,7 @@
+stages: [deploy]
+
+include:
+  - project: artifact-network/commons/ci-templates
+    ref: v1.10
+    file:
+      - templates/mirror-public.yml
